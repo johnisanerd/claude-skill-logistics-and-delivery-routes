@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-logistics-and-delivery-routes",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Logistics and delivery route planning with the Apify Google Maps Directions API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-logistics-and-delivery-routes",
+      "source": "./apify-logistics-and-delivery-routes",
+      "skills": "./",
+      "description": "Plan and price delivery lanes. Distance, ETA, and per-mode travel times per origin and destination pair, looped into a travel-time matrix, dispatch windows, and scheduled corridor refreshes.",
+      "keywords": ["apify", "logistics", "delivery", "route-planning", "eta", "travel-time-matrix", "dispatch", "field-service", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
